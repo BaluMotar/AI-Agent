@@ -1,18 +1,21 @@
-# TaskBot: A File-Based AI Assistant
+# SLE-2 — BFS vs DFS Profiling
 
-A beginner-friendly Python assistant that manages a to-do list. This project demonstrates basic data persistence (File I/O) by saving and reading information from a local text file, allowing the bot to "remember" tasks even after the program is closed.
+**Course:** 02AML204 – Introduction to Artificial Intelligence
 
-## ✨ Features
-* **Persistent Memory:** Saves your tasks to a `agent_memory.txt` file automatically.
-* **View List:** Read back all stored tasks at any time.
-* **Memory Wipe:** Easily clear the text file using a simple chat command.
+This folder contains the SLE-2 implementation and report template for profiling two AI search algorithms on the same problem.
 
-## 🚀 How to Run
+## Run
 
-1. Make sure you have Python installed.
-2. Download or clone this repository.
-3. Open your terminal or command prompt in the project folder.
-4. Run the script:
-   ```bash
-   python task_bot.py
-   
+```bash
+python bfs_vs_dfs.py
+```
+
+The program measures average execution time over 5 runs and counts expanded nodes.
+
+**Important:** Run the program on your own computer and use the measured values in the final report. Do not invent performance values.
+
+## Files
+
+- `bfs_vs_dfs.py` — BFS and DFS implementation + profiling
+- `SLE2_Report_Template.md` — submission-ready report structure
+- `requirements.txt` — no external packages required
